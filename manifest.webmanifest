@@ -1,0 +1,9 @@
+{
+  "name": "Kriatilly — seu espaço de escrita",
+  "short_name": "Kriatilly",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f1edf8",
+  "theme_color": "#241638",
+  "icons": []
+}
